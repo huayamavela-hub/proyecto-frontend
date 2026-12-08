@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Producto Base 1",
+    "descripcion": "Descripción breve y clara de sus características principales.",
+    "precio": 15.00
+  },
+  {
+    "id": 2,
+    "nombre": "Producto Esencial 2",
+    "descripcion": "Ideal para uso diario con acabado limpio y durable.",
+    "precio": 22.50
+  },
+  {
+    "id": 3,
+    "nombre": "Producto Premium 3",
+    "descripcion": "Presentación cuidada pensada para destacar en catálogo.",
+    "precio": 30.00
+  },
+  {
+    "id": 4,
+    "nombre": "Producto Edición Especial",
+    "descripcion": "Cargado dinámicamente desde data/productos.json mediante fetch.",
+    "precio": 38.00
+  }
+]
